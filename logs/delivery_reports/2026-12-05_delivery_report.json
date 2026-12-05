@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "sent_at": "2026-12-05T15:52:25.192057+00:00",
+    "newsletter_date": "2026-12-05",
+    "smtp_server": "smtp.gmail.com",
+    "pipeline_version": "v1.0.0"
+  },
+  "stats": {
+    "total": 4,
+    "sent": 4,
+    "failed": 0
+  },
+  "delivery_log": [
+    {
+      "email": "deadlyhacker12@gmail.com",
+      "status": "success",
+      "subject": "[Daily] Finance Market Digest - 2026 December 5"
+    },
+    {
+      "email": "hello@northerninvest.ca",
+      "status": "success",
+      "subject": "[Daily] Finance Market Digest - 2026 December 5"
+    },
+    {
+      "email": "newperson@example.com",
+      "status": "success",
+      "subject": "[Daily] Finance Market Digest - 2026 December 5"
+    },
+    {
+      "email": "prlinsightspartners@gmail.com",
+      "status": "success",
+      "subject": "[Daily] Finance Market Digest - 2026 December 5"
+    }
+  ]
+}

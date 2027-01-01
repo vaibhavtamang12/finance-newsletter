@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "sent_at": "2027-01-01T15:15:46.393508+00:00",
+    "newsletter_date": "2027-01-01",
+    "smtp_server": "smtp.gmail.com",
+    "pipeline_version": "v1.0.0"
+  },
+  "stats": {
+    "total": 4,
+    "sent": 4,
+    "failed": 0
+  },
+  "delivery_log": [
+    {
+      "email": "deadlyhacker12@gmail.com",
+      "status": "success",
+      "subject": "[Daily] Finance Market Digest - 2027 January 1"
+    },
+    {
+      "email": "hello@northerninvest.ca",
+      "status": "success",
+      "subject": "[Daily] Finance Market Digest - 2027 January 1"
+    },
+    {
+      "email": "newperson@example.com",
+      "status": "success",
+      "subject": "[Daily] Finance Market Digest - 2027 January 1"
+    },
+    {
+      "email": "prlinsightspartners@gmail.com",
+      "status": "success",
+      "subject": "[Daily] Finance Market Digest - 2027 January 1"
+    }
+  ]
+}
